@@ -1,0 +1,6 @@
+[display]
+show_cpu = true
+show_cpu_temp = false
+show_ram = true
+show_storage = true
+show_os = true
