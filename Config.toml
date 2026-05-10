@@ -1,6 +1,8 @@
 [display]
+show_motherboard = false
 show_cpu = true
-show_cpu_temp = false
+show_cpu_temp = true
 show_ram = true
 show_storage = true
 show_os = true
+show_networks = true
